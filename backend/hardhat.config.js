@@ -53,6 +53,12 @@ module.exports = {
       accounts: [PRIVATE_KEY],
       chainId: 14601,
     },
+    // Somnia testnet
+    somnia: {
+      url: "https://dream-rpc.somnia.network",
+      accounts: [PRIVATE_KEY],
+      chainId: 50312,
+    },
   },
   paths: {
     sources: "./contracts",
